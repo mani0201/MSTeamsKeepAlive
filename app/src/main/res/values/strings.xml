@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teams KeepAlive</string>
+    <string name="listener_label">Teams KeepAlive message alerts</string>
+    <string name="channel_service">Keep-alive service</string>
+    <string name="channel_alerts">Teams message alerts</string>
+    <string name="service_title">Teams KeepAlive running</string>
+
+    <!-- Common -->
+    <string name="on">ON</string>
+    <string name="off">OFF</string>
+    <string name="allowed">● Allowed</string>
+    <string name="not_allowed">● Not allowed</string>
+    <string name="not_allowed_tap">● Not allowed. Tap to allow</string>
+    <string name="check_manually">● Check manually</string>
+    <string name="allow">Allow</string>
+    <string name="open">Open</string>
+    <string name="never">never</string>
+    <string name="reset">Reset</string>
+    <string name="cannot_open_settings">Could not open that settings page</string>
+
+    <!-- Dashboard -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_reset_metrics">Reset metrics</string>
+    <string name="reset_metrics_confirm">Clear today\'s counters, totals and the activity log?</string>
+    <string name="dash_keepalive">Teams keep-alive</string>
+    <string name="d_stopped">Stopped. Turn on to keep Teams live.</string>
+    <string name="d_stopped_short">stopped</string>
+    <string name="d_starting">Starting…</string>
+    <string name="d_running">Running · checks every %1$d min</string>
+    <string name="d_paused">Paused outside working hours (%1$s–%2$s)</string>
+    <string name="d_last_check">Last check %1$s</string>
+    <string name="d_next_in">next in %1$d min</string>
+    <string name="d_next_now">next check due now</string>
+    <string name="dash_presence">Teams presence</string>
+    <string name="p_not_connected">Not connected</string>
+    <string name="p_off">Presence keep-alive off</string>
+    <string name="p_waiting">Waiting for first check</string>
+    <string name="p_sign_in_hint">Sign in to keep your status green</string>
+    <string name="account">Account</string>
+    <string name="sign_in_short">Sign in</string>
+    <string name="dash_today">Today</string>
+    <string name="m_checks">Checks</string>
+    <string name="m_presence">Presence updates</string>
+    <string name="m_messages">Teams messages</string>
+    <string name="m_addressed">Messages for me</string>
+    <string name="m_alerts">Vibration alerts</string>
+    <string name="m_uptime">Uptime</string>
+    <string name="m_total">%1$d total</string>
+    <string name="m_errors">%1$d errors today</string>
+    <string name="m_vibrations">%1$d× all · %2$d× for me</string>
+    <string name="m_since">since %1$s</string>
+    <string name="dash_by_hour">Teams messages by hour</string>
+    <string name="last_message">Last: %1$s at %2$s</string>
+    <string name="no_messages_yet">No Teams messages seen today</string>
+    <string name="dash_controls">Quick controls</string>
+    <string name="dash_permissions">Permissions</string>
+    <string name="dash_permissions_ok">Permissions · all allowed</string>
+    <string name="dash_permissions_missing">Permissions · %1$d not allowed</string>
+    <string name="dash_test">Test vibration</string>
+    <string name="test_summary">Any message buzzes %1$d times, a message for you buzzes %2$d times.</string>
+    <string name="dash_activity">Recent activity</string>
+    <string name="no_activity">Nothing yet</string>
+
+    <!-- Quick-control summaries -->
+    <string name="t_presence">Sets your Teams status on every check</string>
+    <string name="t_alerts">Master switch for all message alerts</string>
+    <string name="t_alert_all">Vibrate when any new Teams message arrives</string>
+    <string name="t_alert_addressed">Vibrate when a message is for you: 1:1 chat, @mention or keyword</string>
+    <string name="t_vibrate_strong">Vibrate even on silent or Do Not Disturb</string>
+    <string name="t_schedule">Only active during working hours</string>
+    <string name="t_insistent">Keep ringing until the alert is opened</string>
+    <string name="t_nudge">Reopen Teams when the screen is on and unlocked</string>
+
+    <!-- Settings -->
+    <string name="cat_general">General</string>
+    <string name="service_enabled">Keep-alive running</string>
+    <string name="service_enabled_summary">Runs in the background, also when the phone is locked</string>
+
+    <string name="cat_timing">Timing</string>
+    <string name="interval">Check interval</string>
+    <string name="schedule_enabled">Working-hours schedule</string>
+    <string name="schedule_off">Off: active all the time</string>
+    <string name="schedule_on">On: active only inside the hours and days below</string>
+    <string name="start_time">Start time (HH:mm)</string>
+    <string name="end_time">End time (HH:mm)</string>
+    <string name="active_days">Active days</string>
+    <string name="active_days_summary">Days the schedule applies to</string>
+    <string name="hold_wakelock">Hold CPU wake lock</string>
+    <string name="hold_wakelock_summary">More reliable on aggressive phones, uses more battery</string>
+    <string name="bad_time">Use 24-hour HH:mm, for example 09:00</string>
+
+    <string name="cat_presence">Teams presence (Microsoft 365)</string>
+    <string name="client_id">Azure app client ID</string>
+    <string name="client_id_help">Application (client) ID from your Microsoft Entra app registration. See the README for setup.</string>
+    <string name="tenant">Tenant</string>
+    <string name="tenant_help">Directory (tenant) ID or domain, for example contoso.com. Leave as \"organizations\" if unsure.</string>
+    <string name="sign_in">Sign in to Microsoft 365</string>
+    <string name="sign_in_summary">Tap to sign in with a code in your browser</string>
+    <string name="sign_in_need_client">Enter the Azure app client ID first</string>
+    <string name="sign_out">Sign out</string>
+    <string name="sign_out_confirm">Sign out and release the presence override?</string>
+    <string name="signed_in_as">Signed in as %1$s</string>
+    <string name="sign_in_title">Sign in to Microsoft 365</string>
+    <string name="sign_in_steps">1. Open %1$s in any browser\n2. Enter this code:\n\n%2$s\n\n3. Sign in with your work account.\n\nWaiting for sign-in…</string>
+    <string name="copy_and_open">Copy code &amp; open</string>
+    <string name="sign_in_failed">Sign-in failed</string>
+    <string name="presence_enabled">Keep presence</string>
+    <string name="presence_enabled_summary">Sets your Teams status on every check</string>
+    <string name="presence_availability">Status to show</string>
+
+    <string name="cat_alerts">New message alerts</string>
+    <string name="alerts_enabled">Message alerts</string>
+    <string name="alert_source">Alert source</string>
+    <string name="alert_all">Any new message</string>
+    <string name="vibrate_all_count">Vibrations for any message</string>
+    <string name="alert_addressed">Message for me</string>
+    <string name="vibrate_addressed_count">Vibrations for a message for me</string>
+    <string name="vibrate_pulse">Vibration length</string>
+    <string name="vibrate_strong">Vibrate on silent / DND</string>
+    <string name="popup_mode">Show popup notification</string>
+    <string name="keywords">Keywords</string>
+    <string name="keywords_help">Comma-separated words that also count as addressed to you, for example your first name.</string>
+    <string name="insistent">Repeat sound until opened</string>
+    <string name="follow_schedule">Alerts follow schedule</string>
+    <string name="follow_schedule_summary">Silence alerts outside working hours</string>
+    <string name="alert_sound">Alert sound</string>
+    <string name="alert_sound_summary">Choose the popup tone and Do Not Disturb override</string>
+    <string name="test_all">Test: any message</string>
+    <string name="test_addressed">Test: message for me</string>
+    <string name="test_all_summary">Vibrates %1$d times</string>
+    <string name="test_addressed_summary">Vibrates %1$d times</string>
+    <string name="test_all_text">This is how a new Teams message alerts.</string>
+    <string name="test_addressed_text">This is how a Teams message for you alerts.</string>
+
+    <string name="cat_nudge">Keep Teams app open</string>
+    <string name="nudge">Bring Teams to front</string>
+    <string name="nudge_summary">On every check, reopens Teams if the screen is on and unlocked. For a dedicated phone.</string>
+    <string name="nudge_needs_overlay">Needs \"Display over other apps\" permission</string>
+
+    <string name="cat_permissions">Permissions &amp; reliability</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Show the running status and alert popups</string>
+    <string name="perm_battery">Unrestricted battery</string>
+    <string name="perm_battery_desc">Keeps checks running while the phone sleeps</string>
+    <string name="perm_exact_alarm">Alarms &amp; reminders</string>
+    <string name="perm_exact_alarm_desc">Checks run exactly on time</string>
+    <string name="perm_listener">Notification access</string>
+    <string name="perm_listener_desc">Reads Teams notifications to detect new messages</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_overlay_desc">Optional: needed to bring Teams to the front</string>
+    <string name="app_settings">This app: auto-start</string>
+    <string name="app_settings_summary">On Xiaomi, Oppo, Vivo, Samsung allow auto-start and background activity</string>
+    <string name="teams_settings">Teams app: unrestricted battery</string>
+    <string name="teams_settings_summary">So Teams push messages arrive while the phone sleeps</string>
+</resources>

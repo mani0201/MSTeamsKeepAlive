@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/cat_general" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="service_enabled"
+            app:title="@string/service_enabled"
+            app:summary="@string/service_enabled_summary"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_timing" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="interval_minutes"
+            app:title="@string/interval"
+            app:entries="@array/interval_entries"
+            app:entryValues="@array/interval_values"
+            app:defaultValue="3"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="schedule_enabled"
+            app:title="@string/schedule_enabled"
+            app:summaryOff="@string/schedule_off"
+            app:summaryOn="@string/schedule_on"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="start_time"
+            app:title="@string/start_time"
+            app:defaultValue="09:00"
+            app:dependency="schedule_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="end_time"
+            app:title="@string/end_time"
+            app:defaultValue="18:00"
+            app:dependency="schedule_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <MultiSelectListPreference
+            app:key="active_days"
+            app:title="@string/active_days"
+            app:summary="@string/active_days_summary"
+            app:entries="@array/day_entries"
+            app:entryValues="@array/day_values"
+            app:defaultValue="@array/day_defaults"
+            app:dependency="schedule_enabled"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="hold_wakelock"
+            app:title="@string/hold_wakelock"
+            app:summary="@string/hold_wakelock_summary"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_presence" app:iconSpaceReserved="false">
+        <EditTextPreference
+            app:key="client_id"
+            app:title="@string/client_id"
+            app:dialogMessage="@string/client_id_help"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="tenant"
+            app:title="@string/tenant"
+            app:dialogMessage="@string/tenant_help"
+            app:defaultValue="organizations"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="graph_signin"
+            app:title="@string/sign_in"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="presence_enabled"
+            app:title="@string/presence_enabled"
+            app:summary="@string/presence_enabled_summary"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="presence_availability"
+            app:title="@string/presence_availability"
+            app:entries="@array/presence_entries"
+            app:entryValues="@array/presence_values"
+            app:defaultValue="Available"
+            app:dependency="presence_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_alerts" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="alerts_enabled"
+            app:title="@string/alerts_enabled"
+            app:summary="@string/t_alerts"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="alert_source"
+            app:title="@string/alert_source"
+            app:entries="@array/source_entries"
+            app:entryValues="@array/source_values"
+            app:defaultValue="device"
+            app:dependency="alerts_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="alert_all"
+            app:title="@string/alert_all"
+            app:summary="@string/t_alert_all"
+            app:defaultValue="true"
+            app:dependency="alerts_enabled"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="vibrate_all_count"
+            app:title="@string/vibrate_all_count"
+            app:entries="@array/vibrate_count_entries"
+            app:entryValues="@array/vibrate_count_values"
+            app:defaultValue="3"
+            app:dependency="alert_all"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="alert_addressed"
+            app:title="@string/alert_addressed"
+            app:summary="@string/t_alert_addressed"
+            app:defaultValue="true"
+            app:dependency="alerts_enabled"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="vibrate_addressed_count"
+            app:title="@string/vibrate_addressed_count"
+            app:entries="@array/vibrate_count_entries"
+            app:entryValues="@array/vibrate_count_values"
+            app:defaultValue="5"
+            app:dependency="alert_addressed"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:key="keywords"
+            app:title="@string/keywords"
+            app:dialogMessage="@string/keywords_help"
+            app:dependency="alerts_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="vibrate_pulse_ms"
+            app:title="@string/vibrate_pulse"
+            app:entries="@array/pulse_entries"
+            app:entryValues="@array/pulse_values"
+            app:defaultValue="450"
+            app:dependency="alerts_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="vibrate_strong"
+            app:title="@string/vibrate_strong"
+            app:summary="@string/t_vibrate_strong"
+            app:defaultValue="false"
+            app:dependency="alerts_enabled"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="popup_mode"
+            app:title="@string/popup_mode"
+            app:entries="@array/popup_entries"
+            app:entryValues="@array/popup_values"
+            app:defaultValue="addressed"
+            app:dependency="alerts_enabled"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="alert_insistent"
+            app:title="@string/insistent"
+            app:summary="@string/t_insistent"
+            app:defaultValue="false"
+            app:dependency="alerts_enabled"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="alerts_follow_schedule"
+            app:title="@string/follow_schedule"
+            app:summary="@string/follow_schedule_summary"
+            app:defaultValue="false"
+            app:dependency="alerts_enabled"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="alert_sound"
+            app:title="@string/alert_sound"
+            app:summary="@string/alert_sound_summary"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="test_all"
+            app:title="@string/test_all"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="test_addressed"
+            app:title="@string/test_addressed"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_nudge" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="nudge_teams"
+            app:title="@string/nudge"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_permissions" app:iconSpaceReserved="false">
+        <Preference app:key="perm_notifications" app:title="@string/perm_notifications" app:iconSpaceReserved="false" />
+        <Preference app:key="perm_battery" app:title="@string/perm_battery" app:iconSpaceReserved="false" />
+        <Preference app:key="perm_exact_alarm" app:title="@string/perm_exact_alarm" app:iconSpaceReserved="false" />
+        <Preference app:key="perm_listener" app:title="@string/perm_listener" app:iconSpaceReserved="false" />
+        <Preference app:key="perm_overlay" app:title="@string/perm_overlay" app:iconSpaceReserved="false" />
+        <Preference app:key="teams_settings" app:title="@string/teams_settings" app:iconSpaceReserved="false" />
+        <Preference app:key="app_settings" app:title="@string/app_settings" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="interval_entries">
+        <item>Every 1 minute</item>
+        <item>Every 2 minutes</item>
+        <item>Every 3 minutes</item>
+        <item>Every 5 minutes</item>
+        <item>Every 10 minutes</item>
+        <item>Every 15 minutes</item>
+        <item>Every 30 minutes</item>
+    </string-array>
+    <string-array name="interval_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>30</item>
+    </string-array>
+
+    <string-array name="day_entries">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string-array name="day_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="day_defaults">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="presence_entries">
+        <item>Available</item>
+        <item>Busy</item>
+        <item>Do not disturb</item>
+        <item>Be right back</item>
+        <item>Away</item>
+    </string-array>
+    <string-array name="presence_values">
+        <item>Available</item>
+        <item>Busy</item>
+        <item>DoNotDisturb</item>
+        <item>BeRightBack</item>
+        <item>Away</item>
+    </string-array>
+
+    <string-array name="source_entries">
+        <item>Teams notifications (on this phone)</item>
+        <item>Microsoft Graph (needs sign-in)</item>
+        <item>Both</item>
+    </string-array>
+    <string-array name="source_values">
+        <item>device</item>
+        <item>graph</item>
+        <item>both</item>
+    </string-array>
+
+    <string-array name="vibrate_count_entries">
+        <item>1 time</item>
+        <item>2 times</item>
+        <item>3 times</item>
+        <item>4 times</item>
+        <item>5 times</item>
+    </string-array>
+    <string-array name="vibrate_count_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="pulse_entries">
+        <item>Short (0.25 s each)</item>
+        <item>Medium (0.45 s each)</item>
+        <item>Long (0.7 s each)</item>
+    </string-array>
+    <string-array name="pulse_values">
+        <item>250</item>
+        <item>450</item>
+        <item>700</item>
+    </string-array>
+
+    <string-array name="popup_entries">
+        <item>Only for messages for me</item>
+        <item>For every alerted message</item>
+        <item>Never (vibrate only)</item>
+    </string-array>
+    <string-array name="popup_values">
+        <item>addressed</item>
+        <item>all</item>
+        <item>never</item>
+    </string-array>
+</resources>
